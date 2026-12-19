@@ -1,0 +1,5 @@
+/minifs
+*.img
+*.img.tmp
+.DS_Store
+docs/PRESENTATION_GUIDE.md
